@@ -27,6 +27,7 @@ In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesig
 
 
 **Step 4: Find the Boolean expressions for the inputs of the given flip-flop**
+
 In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is T.
 
 
@@ -43,6 +44,7 @@ Expression for T would be
 
 
 **Step 5: Draw the circuit for implementing JK flip-flop from T flip-flop**
+
 For this, connect the input of the [T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) to the circuit of the Boolean expression for T.
 
 Therefore, the circuit would be:
