@@ -35,6 +35,8 @@ Therefore, write the Boolean expression for T from the conversion table using K-
 K-Map for T:
 
 ![image](https://user-images.githubusercontent.com/73732585/225285211-f52f0e9c-66bf-424f-b5cc-32dfc735f8a6.png)
+
+
 Expression for T would be
 
 ![image](https://user-images.githubusercontent.com/73732585/225285427-7fd9a011-8d7d-4b1c-8559-7ed1007ad642.png)
