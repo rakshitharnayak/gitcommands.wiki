@@ -17,3 +17,18 @@ Then again register R5 is fed back to S0 state and then in this state, it will a
 
 
 As you can see, S0 state reads the data at the first clock cycle, then in the second clock cycle S1 state operation takes, later in the 3rd and 4th clock cycle S2 and S3 state operation takes place respectively.
+
+
+![rtl schematic drawio](https://user-images.githubusercontent.com/73732585/227847841-7c5bc519-b9de-4b8b-8f7e-87372aa300ff.png)
+
+The controller will decide which select line to use.
+
+![controller drawio](https://user-images.githubusercontent.com/73732585/227852510-d63e13fe-1b4f-42ad-b5e1-3652fb1a10a8.png)
+
+At S0 state, all LD(load signal) is enabled except LD5, and the select signal doesn't matter. 
+
+At S1 state, all 4 LD signals are zero, then LD5 is set and select S0 is enabled.
+
+At S2 state, LD5 and S2 is enabled.
+
+At S3 state, LD5 AND S1 is enabled.
