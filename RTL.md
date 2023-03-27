@@ -13,6 +13,7 @@ At S3 state, contents of R5 and R4 are added and stored into register R5
 Then again register R5 is fed back to S0 state and then in this state, it will again freshly read the data and continues the process.
 
 
-![clk rtl drawio](https://user-images.githubusercontent.com/73732585/227843461-2c2201e5-cd6e-4049-9820-bf8344d50794.png)
+![timig clk drawio](https://user-images.githubusercontent.com/73732585/227845239-a7a9a6fc-215e-4a50-9861-030d33e8513f.png)
+
 
 As you can see, S0 state reads the data at the first clock cycle, then in the second clock cycle S1 state operation takes, later in the 3rd and 4th clock cycle S2 and S3 state operation takes place respectively.
