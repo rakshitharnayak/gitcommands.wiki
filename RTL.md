@@ -26,6 +26,7 @@ The controller will decide which select line to use.
 ![controller truth drawio](https://user-images.githubusercontent.com/73732585/227854731-f7c10c32-260b-4325-b83f-bd44c6710170.png)
 
 
+Load signal is enable signal which is given to register, when LD is on then register works.
 
 At S0 state, all LD(load signal) is enabled except LD5, and the select signal doesn't matter. 
 
