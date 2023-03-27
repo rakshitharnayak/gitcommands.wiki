@@ -23,7 +23,8 @@ As you can see, S0 state reads the data at the first clock cycle, then in the se
 
 The controller will decide which select line to use.
 
-![controller drawio (1)](https://user-images.githubusercontent.com/73732585/227854501-e37c1263-0516-4870-a646-3fd3017228d3.png)
+![controller truth drawio](https://user-images.githubusercontent.com/73732585/227854731-f7c10c32-260b-4325-b83f-bd44c6710170.png)
+
 
 
 At S0 state, all LD(load signal) is enabled except LD5, and the select signal doesn't matter. 
