@@ -30,6 +30,9 @@ With advertising revenues falling despite increasing numbers of learners, we nee
 If you have benefited from this site and are able, please give via Paypal. It will allow us to continue into the
 
 
+circuit diagram:
+
+![JK_CIRCUIT_DIAGRAM-removebg-preview](https://user-images.githubusercontent.com/73732585/229414604-c9217b11-d5db-4549-8d7e-0af3058a1324.png)
 
 
 
