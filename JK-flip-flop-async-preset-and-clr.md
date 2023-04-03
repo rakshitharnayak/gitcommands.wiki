@@ -8,7 +8,8 @@ PR and CLR are asynchronous inputs - that is the output responds to these input 
 
 ### Circuit diagram:
 
-![JK_CIRCUIT_DIAGRAM-removebg-preview](https://user-images.githubusercontent.com/73732585/229414604-c9217b11-d5db-4549-8d7e-0af3058a1324.png)
+![jk presetchange drawio](https://user-images.githubusercontent.com/73732585/229476518-176f6942-b039-4783-8646-d0f311814cf2.png)
+
 
 
 
@@ -34,6 +35,7 @@ The above has effect only when the **clock pulse is on the falling edge** (see t
 Applications
 2-bit Up / Down Ripple Counter
 By connecting the CLK input of the second JK flip flop to Q of the first JK FF, we obtain a 2 bit Up Counter. The output is at both Q of the flip flops. The count sequence for Q1Q0 is 00,01,10,11,00,01 ... where Q1 is the MSB (Most Significant Bit) and Q0 (Least Significant Bit) is the LSB.
+
 
 Up Down Counter using JK Flip Flops
 On the other hand, connecting CLK to Q, we obtain a 2 bit Down Counter. The count sequence for Q1Q0 is 00,11,10,01,00,11 ...
