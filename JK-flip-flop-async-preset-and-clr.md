@@ -1,19 +1,38 @@
-The clock input is usually drawn with a triangular input. This flip-flop is a negative edge-triggered flip flop. This means that the flip flop changes output value only when the clock is at a negative edge (or falling clock edge).
+The JK Flip-Flop is a sequential device with 3 inputs (J, K, CLK (clock signal)) and 2 outputs (Q and Q’). J and K are control inputs. 
 
-Notes
-The green switch is a on/off switch (similar to a room light switch). The red switch is a momentary switch (similar to a door bell switch - normally off).
-Q0 is the previous state of Q and Q0 is the previous state of Q.
-PR and CLR are asynchronous inputs - that is the output responds to these input immediately. They are active low inputs. Click on their respective green switches and observe.
-PR presets the output to 1 and CLR clears the output to 0.
-Both PR and CLR cannot be low at the same time - the output is undefined.
-With both PR and CLR set to high, click on J, K (green), CLK (red) and observe.
-Q depends on the J and K inputs on the falling edge of CLK only when both PR and CLR are high.
-When CLK remains low (or high ie no clock transition), changing the J, K inputs will not affect the Q output (or Q equals to Q0, the previous state).
-J and K are synchronous inputs - ie the output changes only at the presence of clock edge (in this example a falling clock edge).
-By setting both PR and CLR to high, it is identical to a basic JK Flip Flop without these 2 control signals.
-[Watch the video](https://electronics-course.com/jk-flip-flop#collapseOne) to learn how to edit the input (thick) waveforms.
+PR and CLR are asynchronous inputs - that is the output responds to these input immediately. They are active low inputs. 
+
+    PR presets the output to 1 and CLR clears the output to 0.
+    Both PR and CLR cannot be low at the same time - the output is undefined.
+
+
+### Circuit diagram:
+
+![JK_CIRCUIT_DIAGRAM-removebg-preview](https://user-images.githubusercontent.com/73732585/229414604-c9217b11-d5db-4549-8d7e-0af3058a1324.png)
+
+
+
+### Truth table:
+
+
+
+From the previous truth table it can be seen that the **CLEAR (CLR) and PRESET** inputs are **active at a low logic level** and put on the Q output of the Flip-Flop, a high logic level regardless of the state of the clock and / or the state of the J and K inputs. (see the J, K and clock inputs with an “X”).
+
+    In order for the J and K inputs and the clock to be functional, the CLEAR and PRESET inputs must be at a “High” logic level (not active), then:
+
+    If inputs are: J = 0 and K = 0, there is a memory or retention state (it keeps the output it had before the entries had changed). (Memory no change)
+
+    If inputs are: J = 0 and K = 1, Q is set to “0” and Q’ to a “1” (Reset)
+
+    If inputs are: J = 1 and K = 0, Q is set to “1” and Q’ to “0”. (Set)
+
+    If inputs are: J = 1 and K = 1, the outputs Q and Q’ of the flip-flop change from a logical level to the opposite (“0” to “1” or “1” to “0”). (Toggle)
+
+The above has effect only when the **clock pulse is on the falling edge** (see the arrow in the “Clock” column)
+
+
 Applications
-2 bit Up / Down Ripple Counter
+2-bit Up / Down Ripple Counter
 By connecting the CLK input of the second JK flip flop to Q of the first JK FF, we obtain a 2 bit Up Counter. The output is at both Q of the flip flops. The count sequence for Q1Q0 is 00,01,10,11,00,01 ... where Q1 is the MSB (Most Significant Bit) and Q0 (Least Significant Bit) is the LSB.
 
 Up Down Counter using JK Flip Flops
@@ -25,18 +44,9 @@ Truncated Ripple Counter
 The natural count sequence is to run through all possible combinations of the bit patterns before repeating itself. A [Truncated Ripple Counter](https://electronics-course.com/truncated-ripple-counter) uses external logic to cause the counter to terminate at a specific count. A decade counter counts from 0 to 9.
 
 
-With advertising revenues falling despite increasing numbers of learners, we need your help to maintain and improve this site, which takes time, money and hard work. Thanks to the generosity of our learners who gave earlier, you are able to use this site at no charge.
-
-If you have benefited from this site and are able, please give via Paypal. It will allow us to continue into the
 
 
-circuit diagram:
-
-![JK_CIRCUIT_DIAGRAM-removebg-preview](https://user-images.githubusercontent.com/73732585/229414604-c9217b11-d5db-4549-8d7e-0af3058a1324.png)
-
-
-
-cases:
+Working:
 
 
 ![jk case1_3 async preset drawio](https://user-images.githubusercontent.com/73732585/229200191-49128cba-5609-41ff-aaf6-f14c55dbdb9a.png)
