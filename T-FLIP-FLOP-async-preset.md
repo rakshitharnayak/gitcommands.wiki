@@ -1,6 +1,6 @@
 The T Flip-Flop is a sequential device with 2 inputs (T, CLK (clock signal)) and 2 outputs (Q and Q’). T is control input. 
 
-**PR and CLR **are asynchronous inputs or **SET and RST** are asynchronous inputs - that is the output responds to these input immediately. They are active low inputs. 
+**PR and CLR** are asynchronous inputs or **SET and RST** are asynchronous inputs - that is the output responds to these input immediately. They are active low inputs. 
 
     SET sets the output to 1 and RST RESETS the output to 0.
     Both SET and RST cannot be low at the same time - the output is undefined.
