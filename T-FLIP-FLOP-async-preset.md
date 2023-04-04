@@ -15,7 +15,8 @@ The T Flip-Flop is a sequential device with 2 inputs (T, CLK (clock signal)) and
 
 **TRUTH TABLE:**
 
-![t truth table async drawio](https://user-images.githubusercontent.com/73732585/229488766-a3dbb2c9-13c1-48f9-927b-9a0296bb1dff.png)
+![t truth table async PRESET drawio](https://user-images.githubusercontent.com/73732585/229692586-5ff58588-e03d-4bcf-95df-6fb674936424.png)
+
 
 
 
