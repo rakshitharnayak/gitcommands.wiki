@@ -19,7 +19,7 @@ The T Flip-Flop is a sequential device with 2 inputs (T, CLK (clock signal)) and
 
 
 
-From the previous truth table it can be seen that the **CLEAR (CLR) and PRESET** inputs are **active at a low logic level** and put on the Q output of the Flip-Flop, a high logic level regardless of the state of the clock and / or the state of the J and K inputs. (see the J, K and clock inputs with an “X”).
+From the previous truth table it can be seen that the **CLEAR (CLR) and PRESET** inputs are **active at a low logic level** and put on the Q output of the Flip-Flop, a high logic level regardless of the state of the clock and / or the state of the T input. (see the T and clock inputs with an “X”).
 
     In order for the T input and the clock to be functional, the SET and RESET inputs must be at a “High” logic level (not active), then:
 
