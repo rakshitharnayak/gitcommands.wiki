@@ -15,7 +15,8 @@ PR and CLR are asynchronous inputs - that is the output responds to these input 
 
 ### Truth table:
 
-![JK ASYNC TRUTH drawio](https://user-images.githubusercontent.com/73732585/230123995-c47548a8-2ebd-4b9e-9d7f-df92099beea8.png)
+![JK PRESET ASYNC TRUTH drawio](https://user-images.githubusercontent.com/73732585/230124316-75ac5101-61f0-4909-85c0-7ec30eaec69c.png)
+
 
 
 From the previous truth table it can be seen that the **CLEAR (CLR) and PRESET** inputs are **active at a low logic level** and put on the Q output of the Flip-Flop, a high logic level regardless of the state of the clock and / or the state of the J and K inputs. (see the J, K and clock inputs with an “X”).
